@@ -164,11 +164,11 @@ jobs:
           - os: macos-latest
             swift: '5.0.0' # oldest
             development: false
-          - os: macos-14
+          - os: macos-15
             swift: latest # action caching architecture mismatch
             development: false
-          - os: macos-14
-            swift: '5.9' # Xcode toolchain inclusion optimization
+          - os: macos-15
+            swift: '6.1' # Xcode toolchain inclusion optimization (Xcode 16.4)
             development: false
           - os: windows-latest
             swift: latest
@@ -196,7 +196,7 @@ jobs:
           - os: ubuntu-22.04
             swift: ${{ fromJSON(vars.SETUPSWIFT_CUSTOM_TOOLCHAINS || '{"ubuntu2204":"https://github.com/swiftwasm/swift/releases/download/swift-wasm-5.10-SNAPSHOT-2024-03-30-a/swift-wasm-5.10-SNAPSHOT-2024-03-30-a-ubuntu22.04_x86_64.tar.gz"}').ubuntu2204 }} # custom toolchain
             development: true
-          - os: macos-14
+          - os: macos-15
             swift: '6.0.3'
             development: false
             sdk: aarch64-swift-linux-musl
